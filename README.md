@@ -12,8 +12,14 @@
 
 ### About Me
 
-I'm a final-year Computer Science and Data Science student at CMRIT, Bengaluru.<br>
-I'm interested in AI and web development.
+**Final-year Computer Science & Data Science student at CMRIT, Bengaluru**
+
+I enjoy working with data and building web apps. I’m especially interested in speech recognition and how people can use it to review their answers while practising for interviews.
+
+- 🎓 B.E. in Computer Science Engineering (Data Science) · Class of 2027
+- 💡 Interested in machine learning, data analysis and software development
+- 🌱 Currently exploring how to evaluate machine learning models beyond accuracy
+- 💼 [LinkedIn](https://www.linkedin.com/in/lakshman-pillai-b31212290/) · 🧩 [LeetCode](https://leetcode.com/u/Lakshman_pillai/)
 
 ---
 
