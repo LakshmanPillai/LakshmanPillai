@@ -45,20 +45,6 @@ I'm interested in AI and web development.
 
 ---
 
-### GitHub Achievements
-
-<p align="center">
-  <a href="https://github.com/LakshmanPillai?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31"><img src="./assets/milestone.svg" width="270" alt="Four-day contribution streak in December 2026"></a>
-</p>
-
----
-
-### Activity & Statistics
-
-<p align="center">
-  <a href="https://github.com/LakshmanPillai?tab=overview"><img src="https://streak-stats.demolab.com/?user=LakshmanPillai&amp;hide_border=true&amp;background=00000000&amp;ring=39B9AF&amp;fire=39B9AF&amp;currStreakLabel=39B9AF&amp;sideLabels=8294A6&amp;currStreakNum=8294A6&amp;sideNums=8294A6&amp;dates=8294A6" width="495" alt="Lakshman Pillai’s GitHub contributions and streaks"></a>
-</p>
-
 <p align="center"><strong>Open to internships in software engineering and applied AI.</strong></p>
 
 <img src="./assets/ridge.svg" alt="" width="100%">
