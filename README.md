@@ -14,7 +14,7 @@
 
 **Final-year Computer Science & Data Science student at CMRIT, Bengaluru**
 
-I enjoy working with data and building web apps. I’m especially interested in speech recognition and how people can use it to review their answers while practising for interviews.
+I enjoy working with data, building web apps and exploring new ways to solve problems with code.
 
 - 🎓 B.E. in Computer Science Engineering (Data Science) · Class of 2027
 - 💡 Interested in machine learning, data analysis and software development
