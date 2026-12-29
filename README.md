@@ -37,9 +37,13 @@ I'm interested in AI and web development.
 
 ### Life at CMRIT
 
-I helped organise first-year orientation and a two-day ideation event.
+Outside the classroom, I’ve been involved in student clubs and campus activities.<br>
+I’ve worked with other students to plan events and coordinate teams.
 
-I’m a student placement coordinator. I’ve also served as president of MUSES and FOSS Cell and as secretary of CCA Club.
+- **Student Placement Coordinator** — CMRIT
+- **Former President** — MUSES (Digital Media Club)
+- **Former President** — FOSS Cell
+- **Former Secretary** — CCA Club
 
 ---
 
