@@ -20,6 +20,7 @@ I enjoy working with data, building web apps and exploring new ways to solve pro
 - 💡 Interested in machine learning, data analysis and software development
 - 🌱 Currently exploring how to evaluate machine learning models beyond accuracy
 - 💼 [LinkedIn](https://www.linkedin.com/in/lakshman-pillai-b31212290/) · 🧩 [LeetCode](https://leetcode.com/u/Lakshman_pillai/)
+- 📫 [lakshmantarun4@gmail.com](mailto:lakshmantarun4@gmail.com)
 
 ---
 
