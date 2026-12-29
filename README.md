@@ -37,8 +37,8 @@ I'm interested in AI and web development.
 
 ### Life at CMRIT
 
-I’ve taken part in hackathons, sports and other extracurricular activities.<br>
-Through student clubs, I’ve helped organise events and coordinate teams.
+Outside the classroom, I’ve been involved in student clubs, campus activities, hackathons, sports and other extracurricular activities.<br>
+I’ve worked with other students to plan events and coordinate teams.
 
 - **Student Placement Coordinator** — CMRIT
 - **Former President** — MUSES (Digital Media Club)
