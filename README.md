@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/skyline.svg" width="100%" alt="Lakshman Pillai — Bengaluru, India">
+  <img src="./assets/lakshman-dark.svg" width="100%" alt="Lakshman Pillai">
 </p>
 
 <p align="center"><strong>Software Engineering · AI · Cloud</strong></p>
