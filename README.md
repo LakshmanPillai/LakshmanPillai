@@ -35,13 +35,11 @@ I'm interested in AI and web development.
 
 ---
 
-### Honors & Leadership
+### Life at CMRIT
 
-| Leadership at CMRIT | Campus activities |
-| --- | --- |
-| **Student Placement Coordinator** · Placement Cell | Co-organised a two-day orientation for first-year students. |
-| **Former President** · MUSES and FOSS Cell | Helped coordinate a two-day ideation event. |
-| **Former Secretary** · CCA Club | Worked with student teams to organise campus events. |
+I helped organise first-year orientation and a two-day ideation event.
+
+I’m a student placement coordinator. I’ve also served as president of MUSES and FOSS Cell and as secretary of CCA Club.
 
 ---
 
