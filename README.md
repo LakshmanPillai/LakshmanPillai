@@ -12,14 +12,8 @@
 
 ### About Me
 
-```yaml
-Name: Lakshman Pillai
-Role: Student Placement Coordinator
-Focus: Applied AI and web development
-Degree: B.E. in CSE (Data Science)
-College: CMRIT, Bengaluru
-Class: 2027
-```
+I'm a final-year Computer Science and Data Science student at CMRIT, Bengaluru.<br>
+I'm interested in AI and web development.
 
 ---
 
