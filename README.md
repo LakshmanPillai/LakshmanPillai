@@ -2,7 +2,7 @@
   <img src="./assets/lakshman-glow.svg" width="100%" alt="Lakshman Pillai">
 </p>
 
-<p align="center"><strong>Software Engineering · AI · Cloud</strong></p>
+<p align="center"><strong>Student</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lakshman-pillai-b31212290/"><img src="./assets/linkedin.svg" height="28" alt="LinkedIn"></a>&nbsp;
